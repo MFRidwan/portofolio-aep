@@ -2,234 +2,160 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equip="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aep Saepudin Anwar -software engineer</title>
-    <link rel="stylesheet" href="./style.css" />
+    <title>Aep Saepudin Anwar | Creative Skills</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
 </head>
 <body>
-    <!-- Header-->
-     <header>
-        <div class="main-container">
-            <div class="nav">
-                <div class="logo">
-                    <a href="/">Flucky</a>
-                </div>
 
-                <nav>
-                    <ul>
-                        <li><a href="#skills">Skills</a></li>
-                        <li><a href="#riwayat">Riwayat Sekolah</a></li>
-                        <li><a href="#project">Project</a></li>
-                        <li><a href="#media">Social Media</a></li>
-                        <li>
-                            <a href="/resume.pdf" target="_blank">
-                                <button class="btn">Resume</button>
-                        </a>
-                    </li>
-                    </ul>
-                </nav>
+<!-- NAVBAR -->
+<header>
+    <div class="container nav">
+        <h2 class="logo">AEP</h2>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#riwayat">Riwayat</a></li>
+            <li><a href="#project">Certificate</a></li>
+            <li><a href="#media">Social</a></li>
+        </ul>
+        <div class="burger" onclick="toggleMenu()">☰</div>
+    </div>
+</header>
 
-                <div class="burger">
-                    <div class="line-1"></div>
-                    <div class="line-2"></div>
-                    <div class="line-3"></div>
-                </div>
-            </div>
-            <section id="hero">
-                <div class="hero-left">
-                    <h3 class="pre-title">My name is</h3>
-                    <h1 class="hero-name">Aep <span>Saepudin Anwar</span></h1>
-                    <p>
-                        create front-end developer with more than +5 years of experience
-                        in enterprise companies and startups. proficient in Javascript and
-                        React. passionate about UI/UX
-                    </p>
-                </div>
-    
-    
-                <div class="hero-right">
-                    <img src="./images/hero.jpeg" alt="">
-    
-                </div>
-            </section>
+<!-- HOME SECTION -->
+<section class="home" id="home">
+    <div class="container home-container">
+        <div class="media-icons">
+            <a href="https://www.instagram.com/flucky.jb21?igsh=NjFnbWtsa29zMXpm" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/6288215990416" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
-     </header>
-     <!-- End of Header-->
-
-     <section id="skills">
-        <div class="Services main-container">
-            <h3 class="pre-title-service">My Skills</h3>
-            <h1 class="section-title Services-title">My Skills</h1>
-
-            <div class="grid-3">
-                <div class="service">
-                    <div class="service-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M3 16l-3-10 7.104 4 4.896-8 4.896 8 7.104-4-3 10h-18zm0 2v4h18v-4h-18z"/>
-                        </svg>
-                    </div>
-                    <h4>UI/UX Design</h4>
-                    <p>Turn what you have in mind of a digital product into reality, For any platform you consider</p>
-                </div>
-            </div>
-
-            <div class="service-2">
-                <div class="service-icon-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M3 18c-1.656 0-3 1.343-3 3s1.344 3 3 3 3-1.343 3-3-1.344-3-3-3zm9 0c-1.656 0-3 1.343-3 3s1.344 3 3 3 3-1.343 3-3-1.344-3-3-3zm0-16c.552 0 1 .449 1 1s-.448 1-1 1-1-.449-1-1 .448-1 1-1zm0-2c-1.656 0-3 1.343-3 3s1.344 3 3 3 3-1.343 3-3-1.344-3-3-3zm9 18c-1.656 0-3 1.343-3 3s1.344 3 3 3 3-1.343 3-3-1.344-3-3-3zm-1.577-1.721l-6.423-5.028v-3.352c-.323.066-.658.101-1 .101s-.677-.035-1-.101v3.352l-6.424 5.028c.695.233 1.323.602 1.844 1.093l5.58-4.372 5.579 4.373c.522-.492 1.15-.861 1.844-1.094z"/>
-                    </svg>
-                </div>
-                <h4>Application Development</h4>
-                <p>Standar designing, building and implementing your Applications with documentation</p>
-            </div>
-            <div class="service-3">
-                <div class="service-icon-3">
-                    <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd"><path d="M12 0c6.623 0 12 5.377 12 12s-5.377 12-12 12-12-5.377-12-12 5.377-12 12-12m2.557 16h-5.115c.546 2.46 1.441 4.114 2.558 5.744 1.194-1.741 2.041-3.41 2.557-5.744m-7.157 0h-4.567c1.236 2.825 3.704 4.972 6.755 5.716-1.048-1.733-1.783-3.658-2.188-5.716m13.767 0h-4.567c-.391 1.988-1.095 3.887-2.175 5.694 3.012-.763 5.517-2.895 6.742-5.694m-14.005-6h-4.962c-.267 1.313-.267 2.685 0 4h4.915c-.119-1.329-.101-2.672.047-4m7.661 0h-5.647c-.165 1.326-.185 2.672-.053 4h5.753c.133-1.328.111-2.673-.053-4m6.977 0h-4.963c.148 1.328.166 2.671.048 4h4.915c.26-1.285.273-2.648 0-4m-12.156-7.729c-3.077.732-5.567 2.886-6.811 5.729h4.653c.435-2.042 1.178-3.985 2.158-5.729m2.355-.048c-1.089 1.77-1.91 3.453-2.463 5.777h4.927c-.534-2.246-1.337-3.948-2.464-5.777m2.368.069c1.013 1.812 1.733 3.76 2.146 5.708h4.654c-1.232-2.816-3.762-4.958-6.8-5.708"/>
-                    </svg>
-                </div>
-                <h4>Web Development</h4>
-                <p>Create and mantain your websites and also take care ofits performance and traffic capacity</p>
-            </div>
+        <div class="info">
+            <h1>Hi, I am <br> <span>Aep Saepudin Anwar</span></h1>
+            <h3>Frontend Developer</h3>
+            <p>I create modern and responsive websites with clean UI and great user experience.</p>
+            <a href="#media" class="btn-home">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
         </div>
-     </section>
-
-     <!--riwayat sekolah-->
-     <section id="riwayat">
-        <div class="Services main-container">
-            <h3 class="pre-title-service">Riwayat Sekolah</h3>
-            <h1 class="section-title Services-title">Riwayat Sekolah</h1>
-
-            <div class="grid-3">
-                <div class="service">
-                    <div class="service-icon">
-                        <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd"><path d="M24 21h-3l1-3h1l1 3zm-12.976-4.543l8.976-4.575v6.118c-1.007 2.041-5.607 3-8.5 3-3.175 0-7.389-.994-8.5-3v-6.614l8.024 5.071zm11.976.543h-1v-7.26l-10.923 5.568-11.077-7 12-5.308 11 6.231v7.769z"/></svg>
-                    </div>
-                    <h4>MI</h4>
-                    <p>Saya Sekolah Di MI ma'arif cikedung yang ber alamat di cikedung</p>
-                </div>
-            </div>
-
-            <div class="service-2">
-                <div class="service-icon-2">
-                    <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd"><path d="M24 21h-3l1-3h1l1 3zm-12.976-4.543l8.976-4.575v6.118c-1.007 2.041-5.607 3-8.5 3-3.175 0-7.389-.994-8.5-3v-6.614l8.024 5.071zm11.976.543h-1v-7.26l-10.923 5.568-11.077-7 12-5.308 11 6.231v7.769z"/></svg>
-                </div>
-                <h4>MTs</h4>
-                <p>Saya Sekolah di MTs ma'arif cikedung yang ber alamat di cikedung</p>
-            </div>
-            <div class="service-3">
-                <div class="service-icon-3">
-                    <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd"><path d="M24 21h-3l1-3h1l1 3zm-12.976-4.543l8.976-4.575v6.118c-1.007 2.041-5.607 3-8.5 3-3.175 0-7.389-.994-8.5-3v-6.614l8.024 5.071zm11.976.543h-1v-7.26l-10.923 5.568-11.077-7 12-5.308 11 6.231v7.769z"/></svg>
-                </div>
-                <h4>SMK</h4>
-                <p>Saya Sekolah Di SMKN 1 Maja yang Ber alamat di maja</p>
-            </div>
+        <div class="home-img">
+            <img src="images/foto .PNG" alt="Aep">
         </div>
-     </section>
+    </div>
+    <a href="#about" class="scroll-down">Scroll Down ↓</a>
+</section>
 
-     <!--End riwayat hidup-->
+<!-- ABOUT SECTION -->
+<section id="about">
+    <div class="container about-container">
+        <div class="about-img">
+            <img src="images/foto .PNG" alt="About Me">
+        </div>
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>Halo, saya <span>Aep Saepudin Anwar</span>. Saya seorang Frontend Developer yang fokus pada pembuatan website modern, responsif, dan interaktif.</p>
+            <p>Saya memiliki minat besar dalam UI/UX Design, Web Development, dan terus belajar teknologi terbaru seperti React, Tailwind CSS, dan Laravel.</p>
+            <p>Tujuan saya adalah menciptakan aplikasi dan website yang tidak hanya menarik secara visual, tetapi juga nyaman digunakan.</p>
+            <a href="#project" class="about-btn">Lihat Project</a>
+        </div>
+    </div>
+</section>
 
-     <!--portofolio-->
-     <section id="project">
-        <div class="Portofolios main-container">
-            <h3 class="pre-title-works">My Works</h3>
-            <h1 class="section-title">Project</h1>
-
-            <div class="grid-3">
-                <div class="Portofolio">
-                    <div class="Portofolio-cover">
-                      <img src="./images/portofolio-1.jpeg" width="80%" height="100%" alt="portofolio-1">  
-                    </div>
-
-                    <div class="portofolio-info">
-                        <div class="portfolio-title">
-                            <h4>Teddy Bear Design</h4>
-                            <a href="/" class="portfolio-link">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M6 17c2.269-9.881 11-11.667 11-11.667v-3.333l7 6.637-7 6.696v-3.333s-6.17-.171-11 5zm12 .145v2.855h-16v-12h6.598c.768-.787 1.561-1.449 2.339-2h-10.937v16h20v-6.769l-2 1.914z"/></svg>
-                            </a>
-                        </div>
-
-                        <div class="portfolio-tags">
-                            <div>React</div>
-                            <div>Tailwind</div>
-                        </div>
-
-                        <p>
-                            Teddy bear design practice for beginners
-                        </p>
-                    </div>
-                </div>
-
-                <!--portofolio-2-->
-                <div class="Portofolio">
-                    <div class="Portofolio-cover">
-                      <img src="./images/portofolio-2.jpeg"  width="90%" height="100%" alt="portofolio-2">  
-                    </div>
-
-                    <div class="portofolio-info">
-                        <div class="portfolio-title">
-                            <h4>Jam Tangan Design</h4>
-                            <a href="/" class="portfolio-link">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M6 17c2.269-9.881 11-11.667 11-11.667v-3.333l7 6.637-7 6.696v-3.333s-6.17-.171-11 5zm12 .145v2.855h-16v-12h6.598c.768-.787 1.561-1.449 2.339-2h-10.937v16h20v-6.769l-2 1.914z"/></svg>
-                            </a>
-                        </div>
-
-                        <div class="portfolio-tags">
-                            <div>Vue</div>
-                            <div>Contentful</div>
-                        </div>
-
-                        <p>
-                            Teddy bear design practice for beginners
-                        </p>
-
-                <!--portofolio-3-->
-                
+<!-- SKILLS SECTION - UPGRADED VIBRANT STYLE -->
+<section id="skills">
+    <div class="skills-header">
+        <h2>⚡ My Skills ⚡</h2>
+        <div class="skills-sub">Creative & Technical Superpowers</div>
+    </div>
+    <div class="skills-grid">
+        <!-- Skill 1: Editing Video & Foto -->
+        <div class="skill-card">
+            <div class="progress-ring">
+                <svg width="100" height="100" class="ring-progress">
+                    <circle cx="50" cy="50" r="45" class="ring-bg"></circle>
+                    <circle cx="50" cy="50" r="45" class="ring-fill fill-editing" stroke="cyan"></circle>
+                </svg>
+                <div class="percentage">88%</div>
+            </div>
+            <i class="fa-solid fa-camera skill-icon"></i>
+            <h3>Editing Video & Foto</h3>
+            <div class="skill-desc">
+                Capcut, Lightroom, Canva, Figma,
+            </div>
+            <div class="skill-tags">
+                <span>🎬 Capcut</span>
+                <span>📸 Lightroom</span>
+                <span>🎨 Canva</span>
+                <span>✨ Figma</span>
             </div>
         </div>
 
-        <div class="Portofolio">
-            <div class="Portofolio-cover">
-              <img src="./images/portofolio-3.jpeg" width="80%" height="100%" margin-left="5px" alt="portofolio-3">  
+        <!-- Skill 2: Web Dev -->
+        <div class="skill-card">
+            <div class="progress-ring">
+                <svg width="100" height="100" class="ring-progress">
+                    <circle cx="50" cy="50" r="45" class="ring-bg"></circle>
+                    <circle cx="50" cy="50" r="45" class="ring-fill fill-web" stroke="cyan"></circle>
+                </svg>
+                <div class="percentage">90%</div>
             </div>
-
-            <div class="portofolio-info">
-                <div class="portfolio-title">
-                    <h4>KaosDesign</h4>
-                    <a href="/" class="portfolio-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M6 17c2.269-9.881 11-11.667 11-11.667v-3.333l7 6.637-7 6.696v-3.333s-6.17-.171-11 5zm12 .145v2.855h-16v-12h6.598c.768-.787 1.561-1.449 2.339-2h-10.937v16h20v-6.769l-2 1.914z"/></svg>
-                    </a>
-                </div>
-
-                <div class="portfolio-tags">
-                    <div>React</div>
-                    <div>Materialize</div>
-                </div>
-
-                <p>
-                    Teddy bear design practice for beginners
-                </p>
-     </section>
-     <!--End of Portofolio-->
-     <section class="contact" id="media">
-        <div class="media main-container">
-            <h3 class="pre-title-service">Social Media</h3>
-            <h1 class="section-title Services-title">Social Media</h1>
-            <div class="media-sosial">
-                <div class="img-sosial">
-                    <img src="/images/instagram.png" alt="instagram">
-                    <div class="title-icon">
-                        <a href="">boxer.jb21</a>
-                    </div>
-                </div>
-
-                <div class="img-sosial">
-                    <img src="/images/tiktok.png" alt="Tiktok">
-                    <div class="title-icon">
-                        <a href="">fluckyy</a>
-                    </div>
-                </div>
+            <i class="fa-solid fa-code skill-icon"></i>
+            <h3>Web Dev</h3>
+            <div class="skill-desc">
+                Build & maintain modern websites. HTML5, CSS3, PHP, BOOTSTRAP.
+            </div>
+            <div class="skill-tags">
+                <span>🌐 HTML</span>
+                <span>🎨 CSS</span>
+                <span>🐘 PHP</span>
+                <span>🚀 BOOTSTRAP</span>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-</body> 
+<!-- RIWAYAT SECTION -->
+<section id="riwayat">
+    <div class="container riwayat-container">
+        <h2>📜 Riwayat & Perjalanan</h2>
+        <div class="riwayat-cards">
+            <div class="riwayat-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>Pendidikan</h3>
+                <p>SMK/SMA Jurusan Rekayasa Perangkat Lunak<br> SMK NEGERI 1 MAJA 2026</p>
+            </div>
+            <div class="riwayat-card">
+                <i class="fa-solid fa-briefcase"></i>
+                <h3>Pengalaman</h3>
+                <p>Praktik Kerja Lapangan Di Bank BJB Majalengka</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT SECTION -->
+<section id="project">
+    <h2>✨ Certificate ✨</h2>
+    <div class="project-cards">
+        <div class="project-card">
+            <img src="images/serti1.jpeg" alt="Teddy Bear Project">
+            <h4>Sertifikat 1</h4>
+        </div>
+        <div class="project-card">
+            <img src="images/serti2.jpeg" alt="Jam Design">
+            <h4>Sertifikat 2</h4>
+        </div>
+    </div>
+</section>
+
+<!-- SOCIAL MEDIA SECTION -->
+<section id="media">
+    <h2>📱 Connect With Me</h2>
+    <div class="social-buttons">
+        <a href="https://www.instagram.com/flucky.jb21?igsh=NjFnbWtsa29zMXpm" class="social-btn"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://wa.me/6288215990416" class="social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
 </html>
